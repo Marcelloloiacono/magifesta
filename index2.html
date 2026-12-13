@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Magifesta | Spettacoli, Musica & Magia</title>
+<!-- Favicon per browser desktop e smartphone -->
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<!-- Descrizione che appare nei risultati di Google -->
+<meta name="description" content="Spettacoli di bolle giganti, magia live e DJ set anni '70/'80/'90 per eventi, piazze, feste private e aziende con Marcello Lo Iacono (DJ Doctor Why & Il Signore delle Bolle).">
+
+<!-- Parole chiave rilevanti per il tuo settore -->
+<meta name="keywords" content="Marcello Lo Iacono, DJ Doctor Why, Il Signore delle Bolle, magifesta, spettacolo bolle di sapone giganti, magia e dj set, animazione eventi Verona, intrattenimento feste piazze">
+
+<!-- Autore del sito -->
+<meta name="author" content="Marcello Lo Iacono">
+
+<!-- Indicizzazione -->
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://www.magifesta.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Magifesta">
+<meta property="og:title" content="Magifesta | Spettacoli di Bolle Giganti, Magia & DJ Set">
+<meta property="og:description" content="Format d'intrattenimento esclusivi per feste private, piazze, locali ed eventi aziendali curati da Marcello Lo Iacono.">
+<meta property="og:url" content="https://www.magifesta.com/">
+<meta property="og:image" content="https://www.magifesta.com/sfondosito.png">
+<meta property="og:locale" content="it_IT">
+
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "EntertainmentBusiness",
+"name": "Magifesta - Marcello Lo Iacono",
+"url": "https://www.magifesta.com/",
+"logo": "https://www.magifesta.com/sfondosito.png",
+"telephone": "+393282117163",
+"email": "marcello1971@gmail.com",
+"areaServed": "Italia",
+"founder": {
+"@type": "Person",
+"name": "Marcello Lo Iacono",
+"alternateName": ["DJ Doctor Why", "Il Signore delle Bolle"]
+},
+"sameAs": [
+"https://www.facebook.com/marcello1971",
+"https://www.instagram.com/djdoctorwhy/",
+"https://www.tiktok.com/@marcelloloiacon0",
+"https://www.youtube.com/@MarcelloLoIacono"
+]
+}
+</script>
+
+<!-- Font Google & FontAwesome Icons -->
+
+
+
+
+
+<style>
+:root {
+--primary: #0F172A; /* Blu scuro elegante */
+--accent: #EAB308;  /* Oro brillante */
+--accent-hover: #CA8A04;
+--secondary: #1E293B; /* Blu notte medio */
+--text-light: #F8FAFC;
+--text-muted: #94A3B8;
+--text-dark: #334155;
+--bg-light: #F1F5F9;
+--whatsapp: #25D366;
+}
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+font-family: 'Open Sans', sans-serif;
+background-color: var(--bg-light);
+color: var(--text-dark);
+line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+font-family: 'Montserrat', sans-serif;
+}
+
+/* HEADER & NAV */
+header {
+background-color: var(--primary);
+position: sticky;
+top: 0;
+z-index: 1000;
+box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.navbar {
+max-width: 1200px;
+margin: 0 auto;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 1rem 2rem; /* Correggendo la riga precedente */
+}
+
+.logo {
+display: flex;
+align-items: center;
+gap: 10px;
+color: var(--text-light);
+text-decoration: none;
+font-size: 1.5rem;
+font-weight: 800;
+letter-spacing: 1px;
+}
+
+.nav-links {
+display: flex;
+list-style: none;
+gap: 2rem;
+align-items: center;
+}
+
+.nav-links a {
+color: var(--text-light);
+text-decoration: none;
+font-weight: 600;
+font-size: 0.95rem;
+transition: color 0.3s;
+}
+
+.nav-links a:hover {
+color: var(--accent);
+}
+
+.btn-cta-nav {
+background-color: var(--accent);
+color: var(--primary) !important;
+padding: 0.6rem 1.2rem;
+border-radius: 30px;
+font-weight: 700 !important;
+transition: transform 0.2s, background-color 0.2s !important;
+}
+
+.btn-cta-nav:hover {
+background-color: var(--accent-hover);
+transform: translateY(-2px);
+}
+
+.image-container {
+position: relative;
+height: 220px;
+background-size: cover;
+background-position: center;
+border-top-left-radius: 16px;
+border-top-right-radius: 16px;
+}
+
+.play-button-overlay {
+position: absolute;
+bottom: 20px;
+left: 50%;
+transform: translateX(-50%);
+background-color: #ff0000;
+color: #ffffff;
+padding: 10px 20px;
+border-radius: 30px;
+font-weight: bold;
+            text-decoration: none;
+            text-decoration: underline;
+box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+transition: background-color 0.3s ease;
+z-index: 10;
+}
+
+.play-button-overlay:hover {
+background-color: #cc0000;
+}
+
+/* HERO SECTION */
+.hero {
+background: linear-gradient(135deg, rgba(15, 23, 42, 0.80) 0%, rgba(30, 41, 59, 0.70) 100%), 
+url('sfondosito.png') center/cover no-repeat;
+color: var(--text-light);
+padding: 6rem 2rem 5rem;
+text-align: center;
+}
+
+.hero-content {
+max-width: 900px;
+margin: 0 auto;
+}
+
+.hero-badge {
+display: inline-block;
+background: rgba(234, 179, 8, 0.2);
+color: var(--accent);
+border: 1px solid var(--accent);
+padding: 0.4rem 1.2rem;
+border-radius: 20px;
+font-size: 0.85rem;
+font-weight: 700;
+margin-bottom: 1.5rem;
+text-transform: uppercase;
+letter-spacing: 1px;
+}
+
+.hero h1 {
+font-size: 2.8rem;
+font-weight: 800;
+line-height: 1.2;
+margin-bottom: 1.5rem;
+}
+
+.hero h1 span {
+color: var(--accent);
+}
+
+.hero p {
+font-size: 1.25rem;
+color: var(--text-muted);
+margin-bottom: 2.5rem;
+max-width: 750px;
+margin-left: auto;
+margin-right: auto;
+}
+
+.hero-buttons {
+display: flex;
+gap: 1rem;
+justify-content: center;
+flex-wrap: wrap;
+}
+
+.btn-primary {
+background-color: var(--accent);
+color: var(--primary);
+padding: 0.9rem 2rem;
+border-radius: 30px;
+text-decoration: none;
+font-weight: 700;
+display: inline-flex;
+align-items: center;
+gap: 8px;
+transition: all 0.3s;
+box-shadow: 0 4px 15px rgba(234, 179, 8, 0.4);
+}
+
+.btn-primary:hover {
+background-color: var(--accent-hover);
+transform: translateY(-3px);
+}
+
+.btn-whatsapp-hero {
+background-color: var(--whatsapp);
+color: white;
+padding: 0.9rem 2rem;
+border-radius: 30px;
+text-decoration: none;
+font-weight: 700;
+display: inline-flex;
+align-items: center;
+gap: 8px;
+transition: all 0.3s;
+box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+}
+
+.btn-whatsapp-hero:hover {
+background-color: #1eb956;
+transform: translateY(-3px);
+}
+
+/* SECTION COMMON */
+section {
+padding: 5rem 2rem;
+}
+
+.section-header {
+text-align: center;
+max-width: 700px;
+margin: 0 auto 3.5rem;
+}
+
+.section-header h2 {
+font-size: 2.2rem;
+color: var(--primary);
+margin-bottom: 0.8rem;
+}
+
+.section-header p {
+color: #64748B;
+font-size: 1.1rem;
+}
+
+/* SHOW CARDS (SERVICES) */
+.shows-grid {
+max-width: 1200px;
+margin: 0 auto;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+gap: 2rem;
+}
+
+.show-card {
+background-color: white;
+border-radius: 16px;
+overflow: hidden;
+box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+transition: transform 0.3s, box-shadow 0.3s;
+display: flex;
+flex-direction: column;
+border: 1px solid #E2E8F0;
+}
+
+.show-card:hover {
+transform: translateY(-8px);
+box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.show-img {
+height: 220px;
+background-size: cover;
+background-position: center;
+position: relative;
+}
+
+.show-badge {
+position: absolute;
+top: 1rem;
+right: 1rem;
+background: rgba(15, 23, 42, 0.85);
+color: var(--accent);
+padding: 0.3rem 0.8rem;
+border-radius: 20px;
+font-size: 0.8rem;
+font-weight: 700;
+}
+
+.show-body {
+padding: 2rem;
+display: flex;
+flex-direction: column;
+flex-grow: 1;
+}
+
+.show-body h3 {
+font-size: 1.4rem;
+color: var(--primary);
+margin-bottom: 0.8rem;
+}
+
+.show-body p {
+color: #475569;
+font-size: 0.95rem;
+margin-bottom: 1.5rem;
+flex-grow: 1;
+}
+
+.show-tags {
+display: flex;
+gap: 8px;
+margin-bottom: 1.5rem;
+flex-wrap: wrap;
+}
+
+.tag {
+background-color: #F8FAFC;
+border: 1px solid #CBD5E1;
+color: #475569;
+font-size: 0.75rem;
+padding: 0.2rem 0.6rem;
+border-radius: 6px;
+font-weight: 600;
+}
+
+.btn-card {
+text-align: center;
+background-color: var(--primary);
+color: white;
+padding: 0.8rem;
+border-radius: 8px;
+text-decoration: none;
+font-weight: 600;
+transition: background-color 0.3s;
+}
+
+.btn-card:hover {
+background-color: #1E293B;
+}
+
+/* FEATURE SECTIONS GENERAL */
+.features-section {
+background-color: var(--primary);
+color: var(--text-light);
+}
+
+#servizi {
+background-color: var(--secondary);
+border-top: 1px solid rgba(255, 255, 255, 0.05);
+border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.features-section .section-header h2 {
+color: var(--text-light);
+}
+
+.features-grid {
+max-width: 1100px;
+margin: 0 auto;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 2rem;
+}
+
+.feature-box {
+background: rgba(255, 255, 255, 0.05);
+border: 1px solid rgba(255, 255, 255, 0.1);
+padding: 2rem;
+border-radius: 12px;
+text-align: center;
+}
+
+.feature-icon {
+font-size: 2.5rem;
+color: var(--accent);
+margin-bottom: 1rem;
+}
+
+.feature-box h3 {
+margin-bottom: 0.8rem;
+font-size: 1.2rem;
+}
+
+.feature-box p {
+color: var(--text-muted);
+font-size: 0.9rem;
+}
+
+/* MEDIA & TESTIMONIALS */
+.reviews-grid {
+max-width: 1100px;
+margin: 0 auto;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 2rem;
+}
+
+.review-card {
+background-color: white;
+padding: 2rem;
+border-radius: 12px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+border-top: 4px solid var(--accent);
+}
+
+.stars {
+color: var(--accent);
+margin-bottom: 1rem;
+}
+
+.review-text {
+font-style: italic;
+color: #334155;
+margin-bottom: 1.2rem;
+font-size: 0.95rem;
+}
+
+.review-author {
+font-weight: 700;
+color: var(--primary);
+font-size: 0.9rem;
+}
+
+.review-role {
+font-size: 0.8rem;
+color: #94A3B8;
+}
+
+/* FOOTER & CONTACT */
+footer {
+background-color: #090D16;
+color: var(--text-muted);
+padding: 4rem 2rem 2rem;
+font-size: 0.9rem;
+}
+
+.footer-content {
+max-width: 1200px;
+margin: 0 auto;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 3rem;
+margin-bottom: 3rem;
+}
+
+.footer-col h4 {
+color: var(--text-light);
+font-size: 1.1rem;
+margin-bottom: 1.2rem;
+}
+
+.footer-col p {
+margin-bottom: 0.8rem;
+}
+
+.footer-col a {
+color: var(--text-muted);
+text-decoration: none;
+transition: color 0.3s;
+}
+
+.footer-col a:hover {
+color: var(--accent);
+}
+
+.social-links {
+display: flex;
+gap: 1rem;
+margin-top: 1rem;
+}
+
+.social-links a {
+display: inline-flex;
+justify-content: center;
+align-items: center;
+width: 40px;
+height: 40px;
+background: rgba(255,255,255,0.1);
+color: white;
+border-radius: 50%;
+font-size: 1.1rem;
+}
+
+.social-links a:hover {
+background: var(--accent);
+color: var(--primary);
+}
+
+.copyright {
+max-width: 1200px;
+margin: 0 auto;
+padding-top: 2rem;
+border-top: 1px solid rgba(255,255,255,0.1);
+text-align: center;
+font-size: 0.8rem;
+}
+
+/* FLOATING WHATSAPP BUTTON */
+.whatsapp-float {
+position: fixed;
+bottom: 25px;
+right: 25px;
+background-color: var(--whatsapp);
+color: white;
+border-radius: 50px;
+padding: 12px 20px;
+display: flex;
+align-items: center;
+gap: 10px;
+box-shadow: 0 10px 25px rgba(37, 211, 102, 0.5);
+text-decoration: none;
+font-weight: 700;
+z-index: 9999;
+transition: transform 0.3s;
+}
+
+.whatsapp-float:hover {
+transform: scale(1.05);
+}
+
+.whatsapp-float i {
+font-size: 1.5rem;
+}
+
+@media (max-width: 768px) {
+.nav-links { display: none; }
+.hero h1 { font-size: 2rem; }
+.hero p { font-size: 1rem; }
+.whatsapp-text { display: none; }
+.whatsapp-float { padding: 15px; border-radius: 50%; }
+}
+
+i{font-style:normal}
+.privacy-link,.legal a{color:#fde68a;text-decoration:underline}
+.privacy-link{font-size:.87rem;white-space:nowrap}
+.social-links{flex-wrap:wrap;gap:.5rem}
+.social-links a{width:auto;height:auto;border-radius:6px;padding:.4rem;font-size:.92rem}
+.legal{max-width:1000px;margin:2rem auto;color:#e2e8f0;overflow-wrap:anywhere}
+.legal h2,.legal h3{color:white;margin:1rem 0 .4rem}
+.legal p{margin-bottom:.8rem}
+.legal, .legal h3,footer,section{scroll-margin-top:100px}
+.legal details{padding:1rem;background:#1e293b;border-radius:12px}
+.legal summary{cursor:pointer;color:#fde68a;font-weight:bold}
+footer{padding-bottom:7rem;overflow-wrap:anywhere}
+.footer-content{grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr))}
+@media(max-width:1100px){.nav-links{display:none}.navbar{flex-wrap:wrap}.logo{font-size:1.1rem}}
+@media(max-width:768px){.privacy-link{font-size:.78rem}.legal{padding-right:0}.whatsapp-float{position:static;width:max-content;margin:1rem auto;border-radius:30px}.whatsapp-text{display:inline}footer{padding-bottom:2rem}}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+<nav class="navbar">
+<a href="index.html" class="logo">
+<img src="favicon.png" alt="Magifesta" style="height: 28px; width: auto; vertical-align: middle; margin-right: 8px;">
+MAGIFESTA
+</a>
+<a class="privacy-link" href="#privacy">Privacy e cookie</a>
+<ul class="nav-links">
+<li><a href="#spettacoli">Gli Spettacoli</a></li>
+<li><a href="#servizi">Servizi</a></li>
+<li><a href="#perche-noi">Perché Sceglierci</a></li>
+
+<li><a href="#contatti">Contatti</a></li>
+<li><a href="https://wa.me/393282117163" target="_blank" rel="noopener noreferrer" class="btn-cta-nav"><i aria-hidden="true" class="fa-brands fa-whatsapp">☏</i> Verifica Data</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+<div class="hero-content">
+<span class="hero-badge"><i aria-hidden="true" class="fa-solid fa-star">★</i> Spettacoli & Musica Live</span>
+<h1>L'emozione della Magia, il ritmo della Musica, la <span>Meraviglia delle Bolle</span>.</h1>
+<p>Format d'intrattenimento esclusivi per Feste Private, Discoteche, Scuole, Piazze ed Eventi Aziendali curati da Marcello Lo Iacono.</p>
+<div class="hero-buttons">
+<a href="https://wa.me/393282117163?text=Ciao%20Marcello,%20vorrei%20informazioni%20sulla%20disponibilit%C3%A0%20per%20un%20evento" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-hero">
+<i aria-hidden="true" class="fa-brands fa-whatsapp">☏</i> Scrivimi su WhatsApp
+</a>
+<a href="#spettacoli" class="btn-primary">
+<i aria-hidden="true" class="fa-solid fa-masks-theater">✦</i> Scopri gli Show
+</a>
+</div>
+</div>
+</section>
+
+<!-- I TRE FORMAT PRINCIPALI -->
+<section id="spettacoli">
+<div class="section-header">
+<h2>I Nostri Show Principali</h2>
+<p>Esperienze uniche progettate per coinvolgere ed emozionare ogni tipologia di pubblico.</p>
+</div>
+
+<div class="shows-grid">
+<!-- FORMAT 1: DJ SET & MAGIC -->
+<div class="show-card">
+<div class="image-container" style="background-image: url('DJDoctorWhy.png');">
+<span class="show-badge">Top Eventi Serali</span>
+<a href="https://www.youtube.com/watch?v=TxxY_huItwA&list=PLWYo9nWDMW0yH3OoyZP_msKZtgGxMwZ_w" target="_blank" rel="noopener noreferrer" class="play-button-overlay">
+                        🎵 Ascolta il Sound
+                        🎵_Ascolta_il_Sound
+</a>
+</div>
+<div class="show-body">
+<h3>THE SOUND OF MAGIC</h3>
+<p>DJ Set & Magic Show. Il ritmo leggendario dei '70, '80 e '90 rigenerato con remix moderni e uniti a performance di magia live tra un beat e l'altro.</p>
+<div class="show-tags">
+<span class="tag">DJ Set Live</span>
+<span class="tag">Magia da Contatto</span>
+<span class="tag">Locali & Club</span>
+</div>
+<a href="https://wa.me/393282117163?text=Info%20per%20The%20Sound%20of%20Magic" class="btn-card">Richiedi Info Show</a>
+</div>
+</div>
+
+<!-- FORMAT 2: BOLLE GIGANTI & FAMIGLIE -->
+<div class="show-card">
+<div class="image-container" style="background-image: url('Il%20signore%20delle%20bolle%20HD.jpeg');">
+<span class="show-badge">Famiglie & Scuole</span>
+<a href="https://youtu.be/sSN_YtllnvA?si=m_cqHskqb3P-FMIT" target="_blank" rel="noopener noreferrer" class="play-button-overlay">
+                        ▶️ Guarda il Video
+                        ▶️_Guarda_il_Video
+</a>
+</div>
+<div class="show-body">
+<h3>IL SIGNORE DELLE BOLLE</h3>
+<p>Un viaggio poetico e spettacolare nel mondo delle Bolle di Sapone Giganti. Giochi di luce, magia scenografica e coinvolgimento diretto per grandi e piccini.</p>
+<div class="show-tags">
+<span class="tag">Bolle Giganti</span>
+<span class="tag">Teatro & Piazze</span>
+<span class="tag">Per Tutte le Età</span>
+</div>
+<a href="https://wa.me/393282117163?text=Info%20per%20Il%20Signore%20delle%20Bolle" class="btn-card">Richiedi Info Show</a>
+</div>
+</div>
+
+<!-- FORMAT 3: EVENTI AZIENDALI & PIAZZE -->
+<div class="show-card">
+<div class="show-img" style="background-image: url('mar-ale.jpg');">
+<span class="show-badge">Soluzione B2B</span>
+</div>
+<div class="show-body">
+<h3>AZIENDE & PRO LOCO</h3>
+<p>Format d'intrattenimento "chiavi in mano" per convention, festival di piazza e centri commerciali. Service audio/luci autonomo e massima puntualità.</p>
+<div class="show-tags">
+<span class="tag">Service Completo</span>
+<span class="tag">Preventivo personalizzato</span>
+<span class="tag">Pro Loco & Enti</span>
+</div>
+<a href="https://wa.me/393282117163?text=Info%20per%20Eventi%20Aziendali%20o%20Piazze" class="btn-card">Richiedi Info Show</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SERVIZI SPECIALI: COMPOSIZIONE MUSICHE SU MISURA -->
+<section class="features-section" id="servizi">
+<div class="section-header">
+<h2>Composizione Musiche Personalizzate</h2>
+<p>Brani inediti e su misura realizzati per dare voce alle tue emozioni e rendere indimenticabile ogni occasione.</p>
+</div>
+
+<div class="features-grid">
+<div class="feature-box">
+<i aria-hidden="true" class="fa-solid fa-music feature-icon">♫</i>
+<h3>Privati & Feste Speciali</h3>
+<p>Dalle colonne sonore per matrimoni ai brani dedicati per compleanni e anniversari: un regalo musicale unico che parla di voi.</p>
+</div>
+
+<div class="feature-box">
+<i aria-hidden="true" class="fa-solid fa-sliders feature-icon">≋</i>
+<h3>Aziende & Brand Identity</h3>
+<p>Jingle, sigle ed identità sonore su misura per aziende, spot pubblicitari, presentazioni di prodotto ed eventi corporate.</p>
+</div>
+
+<div class="feature-box">
+<i aria-hidden="true" class="fa-solid fa-compact-disc feature-icon">◉</i>
+<h3>Produzione Su Misura</h3>
+<p>Arrangiamenti e sonorità studiati nei minimi dettagli per rispecchiare esattamente lo stile e i desideri del cliente.</p>
+</div>
+</div>
+</section>
+
+<!-- PERCHÈ SCEGLIERE MAGIFESTA -->
+<section class="features-section" id="perche-noi">
+<div class="section-header">
+<h2>Perché Affidarsi a Marcello</h2>
+<p>Professionalità fiscale, artistica e tecnica per la massima serenità del tuo evento.</p>
+</div>
+
+<div class="features-grid">
+<div class="feature-box">
+<i aria-hidden="true" class="fa-solid fa-file-invoice-dollar feature-icon">✦</i>
+<h3>Il successo del tuo evento, garantito dall’esperienza</h3>
+<p>Oltre 35 anni di palchi, piazze e feste private: chi mi sceglie lo fa per la certezza di uno spettacolo coinvolgente, puntuale e apprezzato da grandi e piccini.</p>
+</div>
+
+<div class="feature-box">
+<i aria-hidden="true" class="fa-solid fa-sliders feature-icon">≋</i>
+<h3>Service Audio & Luci</h3>
+<p>Attrezzatura professionale autonoma adatta sia per ambienti chiusi che per ampi spazi all'aperto.</p>
+</div>
+
+<div class="feature-box">
+<i aria-hidden="true" class="fa-solid fa-user-check feature-icon">✓</i>
+<h3>Pubblico Entusiasta</h3>
+<p>Centinaia di eventi riusciti e clienti che tornano a scegliermi anno dopo anno: il vero successo di ogni festa si misura dagli applausi e dai sorrisi lasciati.</p>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contatti">
+<div class="footer-content">
+<div class="footer-col">
+<h4>MAGIFESTA</h4>
+<p>Spettacoli scenografici, DJ Set e Magia per rendere unico ed indimenticabile ogni tipo di evento.</p>
+<div class="social-links">
+<a href="https://www.facebook.com/marcello1971" target="_blank" rel="noopener noreferrer">Facebook</a>
+<a href="https://www.instagram.com/djdoctorwhy/" target="_blank" rel="noopener noreferrer">Instagram</a>
+<a href="https://www.tiktok.com/@marcelloloiacon0" target="_blank" rel="noopener noreferrer">TikTok</a>
+<a href="https://www.youtube.com/@MarcelloLoIacono" target="_blank" rel="noopener noreferrer">YouTube</a>
+</div>
+</div>
+
+<div class="footer-col">
+<h4>Contatti Diretti</h4>
+<p><i aria-hidden="true" class="fa-solid fa-phone" style="color:var(--accent);"></i> Referente: Marcello Lo Iacono</p>
+<p><i aria-hidden="true" class="fa-solid fa-mobile-screen" style="color:var(--accent);">☏</i> Tel: <a href="tel:+393282117163">328 211 7163</a></p>
+<p><i aria-hidden="true" class="fa-solid fa-envelope" style="color:var(--accent);">✉</i> Email: <a href="mailto:marcello1971@gmail.com">marcello1971@gmail.com</a></p>
+</div>
+
+<div class="footer-col">
+<h4>Informazioni legali</h4>
+<p>Marcello Lo Iacono è socio di <strong>EasyShow Coop Società Cooperativa</strong>.</p>
+<p>Sede della cooperativa<br>Via Giuliano Cassiani 145, 41122 Modena (MO)<br>P. IVA e C.F. della cooperativa 03716630367<br>REA MO-411679</p>
+<p>Per conoscere il soggetto che stipulerà il contratto ed emetterà la fattura, consulta il preventivo prima di confermare l’evento.</p>
+<a href="#privacy">Informativa privacy</a> · <a href="#cookie">Cookie</a>
+</div>
+</div>
+<div class="legal" id="privacy">
+<h2>Privacy e contatti</h2>
+<p>Informativa ai sensi dell’art. 13 del Regolamento (UE) 2016/679 · 13 dicembre 2026</p>
+<p>Marcello Lo Iacono gestisce questo sito e le richieste iniziali come titolare del trattamento. Per informazioni o per esercitare i tuoi diritti scrivi a <a href="mailto:marcello1971@gmail.com">marcello1971@gmail.com</a>.</p>
+<h3>Quando visiti il sito</h3>
+<p>Per mostrarti le pagine, il server riceve l’indirizzo IP, la data e l’ora, la risorsa richiesta e informazioni sul browser. Il legittimo interesse a far funzionare il sito e a prevenire abusi è la base del trattamento. Gli eventuali registri tecnici servono per il tempo necessario a rilevare e risolvere anomalie o incidenti di sicurezza.</p>
+<h3>Quando chiedi informazioni o un preventivo</h3>
+<p>Per risponderti via telefono, email o WhatsApp utilizzo il tuo nome, il recapito che scegli e i dettagli che comunichi sull’evento. Per un preventivo richiesto da te tratto i dati per adottare misure precontrattuali. Per domande generali o richieste per conto di un ente o di un’azienda mi baso sul legittimo interesse a rispondere alla corrispondenza professionale.</p>
+<p>Sei libero di contattarmi. Senza un recapito o i dettagli essenziali potrei non riuscire a rispondere o a calcolare il prezzo. Per gli spettacoli per famiglie basta indicare il numero di partecipanti e le fasce di età. Evita di inviare nomi o foto dei bambini.</p>
+<h3>Destinatari e conservazione</h3>
+<p>Possono trattare dati i fornitori di hosting, posta elettronica e comunicazione. Se la cooperativa interviene nella gestione dell’incarico, possono esserle comunicati i dati necessari per il preventivo o il contratto. Le richieste restano disponibili fino alla conclusione della corrispondenza o della trattativa. In caso di incarico si conservano i documenti necessari per gli obblighi di legge e, in caso di contestazione, per la tutela dei diritti fino alla sua definizione.</p>
+<p>Alcuni fornitori possono trattare dati fuori dallo Spazio economico europeo. Per i trasferimenti soggetti al GDPR occorre una decisione di adeguatezza o un’altra garanzia applicabile, come le clausole contrattuali standard. Puoi chiedere informazioni e una copia delle garanzie al recapito sopra indicato.</p>
+<h3>I tuoi diritti</h3>
+<p>Puoi chiedere accesso, rettifica, cancellazione, limitazione e, quando prevista, portabilità dei dati. Puoi opporti ai trattamenti basati sul legittimo interesse per motivi legati alla tua situazione particolare e presentare reclamo al <a href="https://www.garanteprivacy.it/">Garante per la protezione dei dati personali</a>.</p>
+<h3 id="cookie">Cookie e servizi esterni</h3>
+<p>Questa pagina non imposta cookie tramite il proprio codice e non integra strumenti di analisi, pubblicità o profilazione. Non utilizza sistemi decisionali automatizzati. Puoi gestire i cookie dalle impostazioni del browser.</p>
+<p>I pulsanti aprono siti o applicazioni esterne solo quando li selezioni. Questi servizi ricevono dati di connessione e applicano le loro informative. Puoi usare il telefono o l’email in alternativa a WhatsApp.</p>
+<p><a href="https://www.whatsapp.com/legal/privacy-policy-eea">WhatsApp</a> · <a href="https://policies.google.com/privacy?hl=it">Google e YouTube</a> · <a href="https://www.facebook.com/privacy/policy/">Facebook e Instagram</a> · <a href="https://www.tiktok.com/legal/page/eea/privacy-policy/it">TikTok</a></p>
+<a href="#contatti">Torna ai contatti</a>
+</div>
+<div class="copyright">
+<p>&copy; Magifesta - Marcello Lo Iacono. Tutti i diritti riservati.</p>
+</div>
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/393282117163?text=Ciao%20Marcello,%20vorrei%20informazioni%20sui%20tuoi%20spettacoli!" aria-label="Parla con Marcello su WhatsApp" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+<i aria-hidden="true" class="fa-brands fa-whatsapp">☏</i>
+<span class="whatsapp-text">Parla con Marcello</span>
+</a>
+
+</body>
+</html>
